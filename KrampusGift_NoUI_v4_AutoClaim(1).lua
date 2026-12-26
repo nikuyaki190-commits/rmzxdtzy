@@ -8,8 +8,8 @@ end
 local RETRY_SECONDS = 10
 -- Edit the target list and webhook before running. Never share your webhook URL.
 local TARGETS = {
-    "AKUNFAKE100", -- user 1
-    "USER2",       -- user 2
+    "pandaredd60", -- user 1
+    "pandaredd61",       -- user 2
     -- "USER3",    -- uncomment to add user 3
 } -- rotates in order
 local WEBHOOK = "" -- Discord webhook URL
