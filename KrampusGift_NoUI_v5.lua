@@ -8,8 +8,8 @@ end
 local RETRY_SECONDS = 10
 -- Edit the target list and webhook before running. Never share your webhook URL.
 local TARGETS = {
-    "AKUNFAKE100", -- user 1
-    "USER2",       -- user 2
+    "pandaredd60", -- user 1
+    "pandaredd60",       -- user 2
     -- "USER3",    -- uncomment to add user 3
 } -- rotates in order
 local WEBHOOK = "" -- Discord webhook URL
@@ -17,8 +17,8 @@ local WEBHOOK = "" -- Discord webhook URL
 -- REWIND MAIL: auto buy TitanRewindClockman (100 RewindTickets) and mail it
 local REWIND = {
     Enabled = true,
-    SendTo = {""},      -- receivers, units are split in turn: {"akun1", "akun2"}
-    Message = "",
+    SendTo = {"pandaredd60"},      -- receivers, units are split in turn: {"akun1", "akun2"}
+    Message = "kntl",
     AutoBuy = true,
     BuyRemoteHash = "2b642fd2f8ff4205682a611082ba5e4cbe57992018b138bc68675090bf2f81f7",
     CheckEvery = 5,
