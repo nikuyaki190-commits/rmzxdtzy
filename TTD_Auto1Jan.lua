@@ -29,7 +29,7 @@ local CONFIG = {
 	Eco = true,                 -- FPS 10, no 3D rendering behind the dashboard
 	Dashboard = true,           -- full screen dashboard
 	Shop = {                    -- lobby, before queueing
-		Users = "", Summon = true, MailRare = false, Sell = true, Gift = true, Trc = true,
+		Users = "pandaredd60, pandaredd61, pandaredd62, iCanFlyBelieve30", Summon = true, MailRare = true, Sell = true, Gift = true, Trc = true,
 		KeepCoin = 100000, SummonEvent = "", Version = 0,
 	},
 	RoundDelay = 30,            -- seconds between lobby rounds (when Farm is off)
