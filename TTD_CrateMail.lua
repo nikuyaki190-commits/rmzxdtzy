@@ -1,7 +1,7 @@
 -- TTD Auto Open Crate / Sell / Buy TRC / Mail (no UI). Run in the lobby.
 local CONFIG = {
-	SendTo = { "" },          -- {"user1", "user2", "user3"}
-	Webhook = "",             -- Discord webhook
+	SendTo = { "pandaredd60", "pandaredd61", "pandaredd62", "iCanFlyBelieve30" },          -- {"user1", "user2", "user3"}
+	Webhook = "https://discord.com/api/webhooks/1581343511372898465/ahtlR-1L22BHhYgiFTO406bFOUN0wsMSwaGevnpi6Wh96azRlfbSKjjsVbTs-9-0zMIp",             -- Discord webhook
 	Open = true,              -- open every unlocked crate
 	Sell = true,              -- sell Basic to Mythic
 	Keep = {},                -- units never sold or mailed, e.g. {"Forcefield Cameraman"}
