@@ -1,6 +1,6 @@
 -- TTD Auto Open Crate / Sell / Buy TRC / Mail (no UI). Run in the lobby.
 local CONFIG = {
-	SendTo = { "pandaredd60", "pandaredd61", "pandaredd62", "iCanFlyBelieve30" },
+	SendTo = { "pandaredd60" },
 	Webhook = "",             -- Discord webhook
 	Open = true,              -- open every unlocked crate
 	Sell = true,              -- sell Basic to Godly
